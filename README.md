@@ -12,7 +12,7 @@ An AI-powered tool to tailor your resume for specific job descriptions using Gra
 ## 🛠️ Tech Stack
 
 - 🐍 Python
-- 🤖 OpenAI / LLM (optional if used for matching)
+- 🤖 OpenAI API (GPT-4o-mini) – resume tailoring
 - 🧾 PyMuPDF (`fitz`) – PDF parsing
 - 🌐 BeautifulSoup / Requests – Web scraping
 - 🖼️ Gradio – Web UI
@@ -20,6 +20,9 @@ An AI-powered tool to tailor your resume for specific job descriptions using Gra
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/yourusername/resume-tailoring-app.git
-cd resume-tailoring-app
-pip install -r requirements.txt
+git clone https://github.com/Pritsam2/Resume-Tailoring-.git
+cd Resume-Tailoring-
+pip install openai python-dotenv gradio requests beautifulsoup4 pymupdf python-docx
+```
+
+Add your OpenAI API key to a `.env` file as `OPENAI_API_KEY=...`, then open `Chat_api_claude.ipynb` and run the cells to launch the Gradio app.
